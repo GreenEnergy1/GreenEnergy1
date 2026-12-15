@@ -10,50 +10,23 @@ Currently exploring software development, Linux, open-source, and the intersecti
 
 ---
 
-### SELECTED WORK
+### Selected work
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+| Project | About |
+|:--|:--|
+| [**Playr**](https://github.com/GreenEnergy1/playr-tauri) | Desktop music player for local music libraries, album artwork and lyrics. |
+| [**Blockr**](https://github.com/GreenEnergy1/Blockr) | Distraction-blocking application designed to help reclaim focus. |
+| [**FileDrop**](https://github.com/GreenEnergy1/filedrop) | Lightweight, self-hosted file-sharing ecosystem. |
+| [**Episode Pickr**](https://github.com/GreenEnergy1/episode_pickr) | A personal tool for discovering what to watch next. |
 
-[**Playr**](https://github.com/GreenEnergy1/playr-tauri)
-
-A desktop music player built around local music libraries, album artwork and lyrics.
-
-\</td>
-\<td width="50%" valign="top">
-
-[**Blockr**](https://github.com/GreenEnergy1/Blockr)
-
-A distraction-blocking application designed to help reclaim focus and productivity.
-
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
-
-[**FileDrop**](https://github.com/GreenEnergy1/filedrop)
-
-An exploration of lightweight, self-hosted file sharing.
-
-\</td> \<td width="50%" valign="top">
-
-[**Episode Pickr**](https://github.com/GreenEnergy1/episode_pickr)
-
-A personal tool for discovering what to watch next.
-
-\</td> \</tr> \</table>
-
----
-
-### CURRENTLY EXPLORING
+### Currently exploring
 
 Python · JavaScript · Flutter · SQL · Linux · Backend development · AI automation
 
-### THE OTHER SIDE
+### Beyond code
 
 Music, anime, animation, and the occasional rabbit hole into something completely unrelated.
 
 ---
 
-\<sub>Learning in public. Building along the way.\</sub>
+<sub>Learning in public. Building along the way.</sub>
